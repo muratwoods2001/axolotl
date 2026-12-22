@@ -62,3 +62,4 @@ Set a naming convention for projects before your first batch run and stick to it
 Axolotl is a third-party desktop application for Windows. Product names and trademarks belong to their respective owners. Interface behaviour and available export formats can differ between releases, so check the version notes before relying on a specific panel or setting.
 
 <!-- m:86f42c8e02 -->
+
